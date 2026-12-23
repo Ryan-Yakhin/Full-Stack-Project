@@ -35,6 +35,13 @@ export default function Dashboard() {
                     <p className="text-slate-500 mt-2">Kelola data guru.</p>
                 </div>
             </Link>
+
+            <Link to="/parents">
+                <div className="bg-white rounded-xl shadow p-6 hover:shadow-lg transition hover:scale-105 hover:bg-gray-950 hover:text-white">
+                    <p className="font-bold">Orang Tua</p>
+                    <p className="text-slate-500 mt-2">Kelola data orang tua.</p>
+                </div>
+            </Link>
         </div>
       </main>
     </div>

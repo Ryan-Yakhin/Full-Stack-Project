@@ -6,6 +6,8 @@ import Dashboard from "./pages/Dashboard";
 import Students from "./pages/Students";
 import Classes from "./pages/Classes";
 import Teachers from "./pages/Teachers";
+import Parents from "./pages/Parents";
+import ParentReports from "./pages/ParentReports";
 import Reports from "./pages/Reports";
 import StudentReports from "./pages/StudentReports";
 import TeacherReports from "./pages/TeacherReports";
@@ -81,6 +83,24 @@ export default function App() {
           element={
             <Private>
               <TeacherReports />
+            </Private>
+          }
+        />
+
+        <Route
+          path="/parents"
+          element={
+            <Private>
+              <Parents />
+            </Private>
+          }
+        />
+
+        <Route
+          path="/parentreports"
+          element={
+            <Private>
+              <ParentReports />
             </Private>
           }
         />

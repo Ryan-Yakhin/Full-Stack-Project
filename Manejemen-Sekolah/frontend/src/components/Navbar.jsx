@@ -34,6 +34,7 @@ export default function Navbar() {
         <div className="flex items-center gap-4 text-sm">
           <Link to="/studentreports">Laporan Siswa</Link>
           <Link to="/teacherreports">Laporan Guru</Link>
+          <Link to="/parentreports">Laporan Orang Tua</Link>
           <Link to="/reports">Laporan Lengkap</Link>
 
           <span className="hidden md:inline text-slate-300">{user?.name}</span>
